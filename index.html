@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>재미있는 문구 생성기</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700&display=swap');
+        body { font-family: 'Noto Sans KR', sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-100 min-h-screen flex flex-col items-center justify-center p-4">
+    <header class="mb-8 text-center">
+        <h1 class="text-3xl font-bold text-gray-800 mb-2">🎉 재미있는 문구 생성기</h1>
+        <p class="text-gray-600">센스 있는 닉네임과 건배사를 만들어보세요!</p>
+    </header>
+
+    <main class="grid grid-cols-1 md:grid-cols-2 gap-6 w-full max-w-2xl">
+        <!-- Toast Generator Card -->
+        <a href="toast.html" class="block group">
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden transform transition duration-300 group-hover:scale-105 group-hover:shadow-xl h-full">
+                <div class="h-32 bg-yellow-400 flex items-center justify-center">
+                    <span class="text-6xl">🍻</span>
+                </div>
+                <div class="p-6 text-center">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-2">건배사 생성기</h2>
+                    <p class="text-gray-600">회식, 모임 분위기를 띄우는<br>센스 있는 건배사 추천!</p>
+                </div>
+            </div>
+        </a>
+
+        <!-- Nickname Generator Card -->
+        <a href="nickname.html" class="block group">
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden transform transition duration-300 group-hover:scale-105 group-hover:shadow-xl h-full">
+                <div class="h-32 bg-indigo-400 flex items-center justify-center">
+                    <span class="text-6xl">🏷️</span>
+                </div>
+                <div class="p-6 text-center">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-2">랜덤 닉네임 생성기</h2>
+                    <p class="text-gray-600">유니크하고 재미있는<br>나만의 닉네임 만들기!</p>
+                </div>
+            </div>
+        </a>
+    </main>
+
+    <footer class="mt-12 text-gray-400 text-sm">
+        &copy; 2024 Funny Phrase Generator
+    </footer>
+</body>
+</html>
